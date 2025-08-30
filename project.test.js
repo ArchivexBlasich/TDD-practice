@@ -2,6 +2,7 @@ import { describe, expect, it } from "@jest/globals";
 import { capitalize } from "./capitalize";
 import { reverseString } from "./reverseString";
 import { calculator } from "./calculator";
+import { caesarCipher } from "./caesarCipher";
 
 describe("Testing Practice", () => {
   it("capitalize", () => {
@@ -47,5 +48,11 @@ describe("Testing Practice", () => {
     it("subtract", () => expect(calculator.subtract(5, 5)).toEqual(0));
     it("divide", () => expect(calculator.divide(5, 5)).toEqual(1));
     it("multiply", () => expect(calculator.multiply(5, 5)).toEqual(25));
+  });
+
+  it("caesar cipher", () => {
+    expect(caesarCipher("xyz", 3)).toBe("abc");
+    expect(caesarCipher("HeLLo", 3)).toBe("KhOOr");
+    expect(caesarCipher("Hello, World!", 3)).toBe("Khoor, Zruog!");
   });
 });
