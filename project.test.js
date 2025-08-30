@@ -1,6 +1,7 @@
 import { describe, expect, it } from "@jest/globals";
 import { capitalize } from "./capitalize";
 import { reverseString } from "./reverseString";
+import { calculator } from "./calculator";
 
 describe("Testing Practice", () => {
   it("capitalize", () => {
@@ -39,5 +40,12 @@ describe("Testing Practice", () => {
     ];
 
     tesCases.forEach((t) => expect(reverseString(t.input)).toEqual(t.expected));
+  });
+
+  describe("calculator", () => {
+    it("addition", () => expect(calculator.add(5, 5)).toEqual(10));
+    it("subtract", () => expect(calculator.subtract(5, 5)).toEqual(0));
+    it("divide", () => expect(calculator.divide(5, 5)).toEqual(1));
+    it("multiply", () => expect(calculator.multiply(5, 5)).toEqual(25));
   });
 });
