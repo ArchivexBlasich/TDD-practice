@@ -3,6 +3,7 @@ import { capitalize } from "./capitalize";
 import { reverseString } from "./reverseString";
 import { calculator } from "./calculator";
 import { caesarCipher } from "./caesarCipher";
+import { analyzeArray } from "./analyzeArray";
 
 describe("Testing Practice", () => {
   it("capitalize", () => {
@@ -54,5 +55,16 @@ describe("Testing Practice", () => {
     expect(caesarCipher("xyz", 3)).toBe("abc");
     expect(caesarCipher("HeLLo", 3)).toBe("KhOOr");
     expect(caesarCipher("Hello, World!", 3)).toBe("Khoor, Zruog!");
+  });
+
+  it("analyze array", () => {
+    let testCase = {
+      average: 4,
+      min: 1,
+      max: 8,
+      length: 6,
+    };
+
+    expect(analyzeArray([1, 8, 3, 4, 2, 6])).toEqual(testCase);
   });
 });
